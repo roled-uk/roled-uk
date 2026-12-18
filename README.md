@@ -19,6 +19,10 @@ Building reliable web platforms with Drupal, WordPress, APIs and AI, with a focu
 | [redirect-map-check](https://github.com/roled-uk/redirect-map-check) | A CLI that checks a site migration's redirect map: wrong destinations, loops, temporary redirects and long chains |
 | [sitemap-to-llms-txt](https://github.com/roled-uk/sitemap-to-llms-txt) | Builds an `llms.txt` file for any website from its sitemap, so AI tools can find its key pages |
 | [image-alt-audit](https://github.com/roled-uk/image-alt-audit) | Audits a website's images for missing and unhelpful alt text, page by page |
+| [drupal-patch-audit](https://github.com/roled-uk/drupal-patch-audit) | Checks each Composer patch's Drupal.org issue and flags patches that are fixed upstream or closed, so they can be removed |
+| [cookie-consent-scan](https://github.com/roled-uk/cookie-consent-scan) | Opens a site in a real browser and lists the cookies and trackers it sets before the visitor gives consent |
+| [domain-expiry-check](https://github.com/roled-uk/domain-expiry-check) | A GitHub Action and CLI that checks domain expiry dates through RDAP and warns before they lapse |
+| [security-txt-check](https://github.com/roled-uk/security-txt-check) | Validates a site's `security.txt` against RFC 9116: contacts, expiry, location and format |
 | [sensible-security-headers](https://github.com/roled-uk/sensible-security-headers) | A WordPress plugin that sends sensible HTTP security headers, with a settings page and Site Health check |
 | [lando-drupal-tips](https://github.com/roled-uk/lando-drupal-tips) | A field guide to the Lando and Drupal gotchas that cost hours, each with its fix |
 | [agent-workflow](https://github.com/roled-uk/agent-workflow) | A working method for AI coding agents: instructions, delegation briefs and project templates |

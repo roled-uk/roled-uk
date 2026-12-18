@@ -15,8 +15,11 @@ Building reliable web platforms with Drupal, WordPress, APIs and AI, with a focu
 | [site-health-check](https://github.com/roled-uk/site-health-check) | A dependency-free Node.js CLI that checks certificates, redirects, security headers, robots.txt and sitemaps |
 | [website-health-report-action](https://github.com/roled-uk/website-health-report-action) | A GitHub Action that runs those checks on a schedule and writes a report to the job summary |
 | [drupal-update-report-action](https://github.com/roled-uk/drupal-update-report-action) | A GitHub Action and CLI that reads `composer.lock` and flags Drupal security updates, unsupported modules and outdated releases |
+| [drupal-config-review-action](https://github.com/roled-uk/drupal-config-review-action) | A GitHub Action that summarises Drupal configuration changes in pull requests in plain English and flags risky ones |
 | [redirect-map-check](https://github.com/roled-uk/redirect-map-check) | A CLI that checks a site migration's redirect map: wrong destinations, loops, temporary redirects and long chains |
 | [sitemap-to-llms-txt](https://github.com/roled-uk/sitemap-to-llms-txt) | Builds an `llms.txt` file for any website from its sitemap, so AI tools can find its key pages |
+| [image-alt-audit](https://github.com/roled-uk/image-alt-audit) | Audits a website's images for missing and unhelpful alt text, page by page |
+| [sensible-security-headers](https://github.com/roled-uk/sensible-security-headers) | A WordPress plugin that sends sensible HTTP security headers, with a settings page and Site Health check |
 | [lando-drupal-tips](https://github.com/roled-uk/lando-drupal-tips) | A field guide to the Lando and Drupal gotchas that cost hours, each with its fix |
 | [agent-workflow](https://github.com/roled-uk/agent-workflow) | A working method for AI coding agents: instructions, delegation briefs and project templates |
 
